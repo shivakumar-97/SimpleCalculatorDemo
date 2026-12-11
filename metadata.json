@@ -1,0 +1,8 @@
+{
+  "name": "Calcule",
+  "description": "A clean, modern calculator application with dark mode support and persistent calculation history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
